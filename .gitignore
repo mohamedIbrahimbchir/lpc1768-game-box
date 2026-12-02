@@ -1,0 +1,24 @@
+# Keil build output
+keil/Objects/
+keil/Listings/
+keil/DebugConfig/
+*.uvguix.*
+*.bak
+*.dep
+*.axf
+*.bin
+*.hex
+*.map
+*.lst
+*.o
+*.crf
+*.d
+
+# Mbed CE build output
+legacy/mbed-ce/build/
+legacy/mbed-ce/mbed-os/
+
+# Editors / OS
+.vscode/
+Thumbs.db
+desktop.ini
